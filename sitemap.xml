@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://calioapp.xyz/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://calioapp.xyz/legal</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://calioapp.xyz/legal/privacy</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://calioapp.xyz/legal/terms</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://calioapp.xyz/legal/subscription</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://calioapp.xyz/legal/health</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://calioapp.xyz/legal/ai</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://calioapp.xyz/legal/community</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://calioapp.xyz/legal/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://calioapp.xyz/legal/privacy/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://calioapp.xyz/legal/terms/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://calioapp.xyz/legal/subscription/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://calioapp.xyz/legal/health/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://calioapp.xyz/legal/ai/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://calioapp.xyz/legal/community/</loc><lastmod>2026-12-16</lastmod></url>
 </urlset>
